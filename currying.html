@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Currying </title>
+</head>
+
+<body>
+    <script>
+        //         7. Currying (23–24)
+
+        // 1 Create a curried function add(a)(b)(c) that returns sum.
+        function sum (a){
+            return function(b){
+                return function(c){
+                    console.log(a+b+c);
+                    
+                }
+            }
+        }
+          sum(20)(40)(23)
+
+        // 2 Create a curried function multiply(a)(b)(c).
+         function  multiply(d){
+            return function(e){
+                return function(f){
+                    console.log(d*e*f);
+                    
+                }
+            }
+        }
+          multiply(2)(4)(3)
+
+
+
+
+
+    </script>
+</body>
+
+</html>

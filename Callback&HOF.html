@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Callback & Higher Order Functions </title>
+</head>
+
+<body>
+    <script>
+        //         6. Callback & Higher Order Functions (19–22)
+
+        // 1 Create a function processData(callback) and call the callback.
+        function processData(callback) {
+            callback();
+        }
+        processData(function () {
+            console.log("Hello");
+        });
+
+        processData(() => {
+            console.log("Hi");
+        });
+
+        // 2 Create a function calculate(a,b,operation) where operation is callback for add/sub.
+        function calculate(a, b, operation) {
+            return operation(a, b);
+        }
+
+        function add(x, y) {
+            return x + y;
+        }
+
+        function subtract(x, y) {
+            return x - y;
+        }
+        console.log(calculate(10, 5, add));
+
+
+        // 3 Create a callback function that prints 'Task Completed' after a calculation.
+        function calculate1(a, b, callback) {
+            let result = a + b;
+            console.log("Calculation result:", result);
+            callback();
+        }
+
+        function taskCompleted() {
+            console.log("Task Completed");
+        }
+        calculate(10, 5, taskCompleted);
+
+
+
+        // 4 Create a function that accepts a callback and prints user data.
+        function getUserData(callback) {
+            let user = {
+                name: "John",
+                age: 25,
+                city: "New York"
+            };
+            callback(user);
+        }
+        function displayUser(user) {
+            console.log("Name:", user.name);
+            console.log("Age:", user.age);
+            console.log("City:", user.city);
+        }
+
+        getUserData(displayUser);
+
+    </script>
+</body>
+
+</html>

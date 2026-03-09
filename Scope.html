@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scope</title>
+</head>
+
+<body>
+    <script>
+        //         3. Scope (10–12)
+        // 1 Create a variable company = 'Stackly' outside a function and access it inside a function.
+        let company = 'Stackly';
+
+        function companyname() {
+            console.log(company);
+
+        }
+        companyname()
+
+
+        // 2 Create a block using if(true) and test var, let, const scope behavior.
+        function scope() {
+            if (true) {
+
+                var varVariable = "Var";
+                let letvariable = "let";
+                const constVariable = "const";
+
+                console.log("Inside the Block");
+                console.log(varVariable);
+                console.log(letvariable);
+                console.log(constVariable);
+            }
+            console.log("outside the Block");
+            console.log(varVariable);
+            //    console.log(letvariable);
+            //    console.log(constVariable);
+
+        } scope()
+        console.log("outside the function");
+        //    console.log(varVariable);
+        //    console.log(letvariable);
+        //    console.log(constVariable);
+
+
+        // 3 Create a function where a variable inside the function cannot be accessed outside.
+        function scope1() {
+            let msg = "Hi"
+            console.log(msg);
+
+        } scope1()
+        // console.log(msg);  //Error
+        
+
+    </script>
+</body>
+
+</html>

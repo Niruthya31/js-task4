@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Default Parameters</title>
+</head>
+
+<body>
+    <script>
+        //         2. Default Parameters (7–9)
+
+        // 1 Create a function createEmployee(name, role='Trainee') and print employee details.
+        function createEmployee(name, role = "Trainee") {
+            console.log(`Name: ${name}, Role:${role}`);
+
+        } createEmployee("Niruthya")
+        // 2 Create a function calculateDiscount(price, discount=10).
+        function calculateDiscount(price, discount = 10) {
+            let finalPrice = price - (price * discount / 100);
+            return finalPrice;
+
+        } console.log(calculateDiscount(200));
+
+
+        // 3 Create a function orderFood(item, quantity=1).
+        function orderFood(item, quantity = 1) {
+            console.log(`Order placed: ${quantity} x ${item}`);
+        } orderFood("fruits", quantity = 1)
+
+
+    </script>
+</body>
+
+</html>

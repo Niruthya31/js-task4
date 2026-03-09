@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread Operator</title>
+</head>
+
+<body>
+    <script>
+        //         10. Spread Operator (29–31)
+        // 1 Merge two arrays [1,2,3] and [4,5,6] using spread.
+        let arr1 = [1, 2, 3];
+        let arr2 = [4, 5, 6];
+
+        let mergedArray = [...arr1, ...arr2];
+
+        console.log(mergedArray);
+
+        // 2 Clone an array [10,20,30] using spread operator.
+        let originalArray = [10, 20, 30];
+        let clonedArray = [...originalArray];
+        console.log("Original:", originalArray);
+        console.log("Cloned:", clonedArray);
+
+
+        // 3 Merge two objects: {name:'John'} and {role:'Developer'}.
+        let obj1 = { name: 'John' };
+        let obj2 = { role: 'Developer' };
+        let merged = { ...obj1, ...obj2 };
+
+        console.log(merged);
+
+
+    </script>
+</body>
+
+</html>

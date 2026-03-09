@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+
+<body>
+    <script>
+        //         1. Functions (1–6)
+        // 1 Create a function greetUser(name) that prints 'Welcome to Stackly, {name}'.
+        function greetUser(name) {
+            console.log(`Welcome to Stackly, ${name}`);
+        }
+        greetUser("Niruthya");
+
+        // 2 Create a function calculateSalary(basic, bonus) and return the total salary.
+        function calculateSalary(basic, bonus) {
+            return basic + bonus;
+        }
+        console.log(calculateSalary(15000, 5000));
+
+
+        // 3 Create a function checkEvenOdd(num) that returns 'Even' or 'Odd'.
+        function checkEvenOdd(num) {
+            if (num % 2 == 0) {
+                return "Even";
+
+            } else {
+                return "odd";
+            }
+        }
+        console.log(checkEvenOdd(5));
+
+        // 4 Create a function findMax(a,b,c) that returns the largest number.
+        function findMax(a, b, c) {
+            if (a >= b && a >= c) {
+                return a;
+            } else if (b >= a && b >= c) {
+                return b;
+            } else {
+                return c;
+            }
+        } console.log(findMax(2, 7, 23));
+
+
+        // 5 Create a function calculateGST(price) that returns price + 18% GST.
+        function calculateGST(price) {
+            return price + (price * 0.18);
+
+        } console.log(calculateGST(80));
+
+        // 6 Create a function login(username,password) that checks if username ='admin'and password ='1234'.
+        function login(username, password) {
+            if (username === "admin" && password === "1234") {
+                return "Login Successful";
+            } else {
+                return "Login Failed";
+            }
+        } console.log(login("admin", "1234"));
+
+
+    </script>
+</body>
+
+</html>

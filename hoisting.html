@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoisting</title>
+</head>
+
+<body>
+    <script>
+        //         4. Hoisting (13–15)
+
+        // 1 Print a variable before declaring using var and observe output.
+        console.log(myname);  //output : undefined
+
+        var myname = "Niruthya";
+        console.log(myname);  ////output : Niruthya
+
+
+        // 2 Try printing let variable before declaration and check error.
+
+        console.log(myname1);  // ReferenceError: Cannot access 'myname1' before initialization
+
+        let myname1 = "Niruthya";
+        console.log(myname1);
+
+
+        // 3 Create a function call before function declaration and observe behavior.
+        call()
+        function call() {
+            console.log("hi");
+
+        }
+
+    </script>
+
+</body>
+
+</html>

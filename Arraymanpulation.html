@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array manipulation</title>
+</head>
+
+<body>
+    <script>
+        //         13. Array Manipulation (39–40)
+
+        // 1 Create an array [1,2,3,4,5] and perform push, pop, shift, unshift.
+        let arr = [1, 2, 3, 4, 5];
+        console.log("Original array:", arr);
+        arr.push(6);
+        console.log("After push:", arr);
+        arr.pop();
+        console.log("After pop:", arr);
+        arr.shift();
+        console.log("After shift:", arr);
+        arr.unshift(1);
+        console.log("After unshift:", arr);
+
+
+        // 2 Use splice() to replace 40,50 with 4,5 in [1,2,3,40,50,6].
+        let arr1 = [1, 2, 3, 40, 50, 6];
+        arr.splice(3, 2, 4, 5);
+
+        console.log(arr); 
+    </script>
+</body>
+
+</html>

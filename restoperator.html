@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Rest Operator</title>
+</head>
+
+<body>
+    <script>
+        //         11. Rest Operator (32–34)
+
+        // 1 Create a function sumAll(...numbers) that returns total sum.
+        function sumAll(...numbers) {
+            let total=0 ;
+            for (let num of numbers) {
+                total += num;
+            }
+            return total;
+        } console.log(sumAll(1, 2, 3));
+
+
+        // 2 Create a function that prints first argument and rest arguments separately.
+        function printArgs(first, ...rest) {
+            console.log("First argument:", first);
+            console.log("Rest arguments:", rest);
+        }
+        printArgs(10, 20, 30, 40, 50);
+
+        // 3 Create a function that accepts multiple product prices and returns total bill
+        function calculateTotal(...prices) {
+            let total=0;
+            for (let price of prices) {
+                total += price;
+            }
+            return total;
+        }
+        console.log("Total bill: " + calculateTotal(100, 200, 150));
+
+    </script>
+</body>
+
+</html>

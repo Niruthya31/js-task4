@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructuring</title>
+</head>
+
+<body>
+    <script>
+        //         12. Destructuring (35–38)
+
+        // 1 Destructure array [10,20,30,40] into variables.
+        let numbers = [10, 20, 30, 40];
+        let [a, b, c, d] = numbers;
+        console.log(a);
+
+        // 2 Destructure object {name:'Naveen', role:'Developer', salary:40000}.
+        let employee = {
+            name: 'Naveen',
+            role: 'Developer',
+            salary: 40000
+        };
+        let { name, role, salary } = employee;
+        console.log(name, role, salary);
+
+
+        // 3 Extract first and last element from array using destructuring.
+        let arr = [10, 20, 30, 40, 50];
+        let [first, ...rest] = arr;
+        let last = rest.pop();
+
+        console.log("First:", first);
+        console.log("Last:", last);
+
+        // 4 Destructure nested array [1,2,[3,4]].
+        let arr1 = [1, 2, [3, 4]];
+        let [e, f, [g, h]] = arr1;
+
+        console.log(e); 
+        console.log(f); 
+        console.log(g); 
+        console.log(h); 
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Types</title>
+</head>
+
+<body>
+    <script>
+        //         5. Function Types (16–18)
+
+        // 1 Write a named function that prints 'Named Function Example'.
+        function named(type) {
+            console.log(type);
+
+        } named("Named Function Example")
+
+        // 2 Write an anonymous function stored in a variable to multiply two numbers.
+        let multiply = function (a, b) {
+            return a * b;
+        }
+        console.log(multiply(5, 3));
+
+        // 3 Write an arrow function that returns square of a number.
+
+        let square = (num) => {
+            return num * num;
+        }
+        console.log(square(5));
+
+    </script>
+</body>
+
+</html>

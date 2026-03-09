@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IIFE</title>
+</head>
+
+<body>
+    <script>
+        //         8. IIFE (25–26)
+
+        // 1 Write an IIFE that prints 'Website Loaded'.
+        (function () {
+            console.log("Website Loaded");
+        })();
+
+
+        // 2 Create an IIFE that calculates discount price of a product.
+        (function (price, discount) {
+            let finalPrice = price - (price * discount / 100);
+            console.log(`Product Price: ₹${price},Discount: ${discount}%,final price: ₹${finalPrice}`);
+        })(1000, 10);
+
+        
+    </script>
+</body>
+
+</html>

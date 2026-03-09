@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator Functions </title>
+</head>
+
+<body>
+    <script>
+        //         9. Generator Functions (27–28)
+
+        // 1 Create a generator that yields 3 random discount coupons.
+        function* couponGenerator() {
+            yield "SAVE10";
+            yield "SAVE20";
+            yield "SAVE30";
+        }
+        let coupons = couponGenerator();
+        console.log(coupons.next().value);
+
+        // 2 Create a generator that yields 3 motivational messages for developers.
+        function* motivationalMessages() {
+            yield "Keep coding";
+            yield " you're doing great!";
+            yield "Bugs are just opportunities to learn!";
+        }
+        let messages = motivationalMessages();
+        console.log(messages.next().value);
+        console.log(messages.next().value);
+        console.log(messages.next().value);
+
+    </script>
+</body>
+
+</html>
